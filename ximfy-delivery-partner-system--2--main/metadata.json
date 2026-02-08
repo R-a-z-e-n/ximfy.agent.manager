@@ -1,0 +1,7 @@
+{
+  "name": "Ximfy Delivery Partner System",
+  "description": "A comprehensive onboarding and management portal for Ximfy delivery partners, featuring multi-step registration, live document verification, and earnings tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
